@@ -2,7 +2,7 @@ Summary:	The Festival speech sythesis system
 Summary(pl.UTF-8):	System syntezy mowy Festival
 Name:		festival-voices
 Version:	2.4
-Release:	2
+Release:	3
 License:	BSD-like (except for festival.el, which is on GPL)
 Group:		Applications/Sound
 Source0:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_ahw_cg.tar.gz
@@ -350,7 +350,7 @@ wykonywane żadne ręczne korekty.
 %prep
 %setup -qcT -b0 -b1 -b2 -b3 -b4 -b5 -b6 -b7 -b8 -b9 -b10 -b11 -b12 -b13 -b14
 
-mv festival/lib/voices .
+mv ../festival/lib/voices .
 touch test
 
 %install

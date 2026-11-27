@@ -1,40 +1,40 @@
 Summary:	The Festival speech sythesis system
 Summary(pl.UTF-8):	System syntezy mowy Festival
 Name:		festival-voices
-Version:	2.4
-Release:	3
+Version:	2.5
+Release:	1
 License:	BSD-like (except for festival.el, which is on GPL)
 Group:		Applications/Sound
-Source0:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_ahw_cg.tar.gz
-# Source0-md5:	523b518e9da28c90e80c87a06de470a4
-Source1:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_aup_cg.tar.gz
-# Source1-md5:	b2c4c78a0be1fc878ba8893e3e15bb9f
-Source2:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_awb_cg.tar.gz
-# Source2-md5:	53d93d0ee910bde62d85ca261edd67e1
-Source3:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_axb_cg.tar.gz
-# Source3-md5:	4f3b23b522482139a51a1083a30542cb
-Source4:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_bdl_cg.tar.gz
-# Source4-md5:	d665708938035b0aa4e87de855e5e013
-Source5:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_clb_cg.tar.gz
-# Source5-md5:	0931e03fd79a4c3bbdef5beca2b72429
-Source6:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_fem_cg.tar.gz
-# Source6-md5:	06455a3b3fca52087a63708356decc1d
-Source7:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_gka_cg.tar.gz
-# Source7-md5:	ecbbb2f0d516ea315242cd0765e866bd
-Source8:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_jmk_cg.tar.gz
-# Source8-md5:	e5a7900dd0878d9ea1f366a5c4dcb39b
-Source9:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_ksp_cg.tar.gz
-# Source9-md5:	ada3249931e3cbab8f624d5c7107a2eb
-Source10:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_rms_cg.tar.gz
-# Source10-md5:	9dca49338804f4081ebc2e65ac1b88fe
-Source11:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_rxr_cg.tar.gz
-# Source11-md5:	4d349e3fe9cdf81af97b42604509647a
-Source12:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_cmu_us_slt_cg.tar.gz
-# Source12-md5:	d7f992fea3000e2aa2139d72103dd17f
-Source13:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_kallpc16k.tar.gz
-# Source13-md5:	3869af78f473b616601cac3fa83cc14e
-Source14:	http://www.cstr.ed.ac.uk/downloads/festival/%{version}/voices/festvox_rablpc16k.tar.gz
-# Source14-md5:	34cb2478f5b8fa1ed02f5cbb496c1dcd
+Source0:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_ahw_cg.tar.gz
+# Source0-md5:	3fac574c9b17910e0f0d3de217cb8e81
+Source1:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_aup_cg.tar.gz
+# Source1-md5:	d62ae76832d4f47c9a6309ed57d05ebd
+Source2:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_awb_cg.tar.gz
+# Source2-md5:	5fda5b790ea6bda7096cfd5d5a2440c0
+Source3:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_axb_cg.tar.gz
+# Source3-md5:	f211c82062f45a3004e4b27c3c6686ab
+Source4:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_bdl_cg.tar.gz
+# Source4-md5:	2e410d1988224bc97b0905eb98388b49
+Source5:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_clb_cg.tar.gz
+# Source5-md5:	d36a1c79bc1fb6dc3e3c9ee033a9f22e
+Source6:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_fem_cg.tar.gz
+# Source6-md5:	837c63ba7887376fd2d572e6258a2619
+Source7:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_gka_cg.tar.gz
+# Source7-md5:	96172153b92494a367316e59f04b0f74
+Source8:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_jmk_cg.tar.gz
+# Source8-md5:	9fdabab0f337020da0dd97384c16481b
+Source9:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_ksp_cg.tar.gz
+# Source9-md5:	4a1b1a9090225f9688d3e4c769125ad8
+Source10:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_rms_cg.tar.gz
+# Source10-md5:	cb91afd35e8af7eee10f11037589aa9f
+Source11:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_rxr_cg.tar.gz
+# Source11-md5:	ccefd691343ce19132edb10e7114d3a8
+Source12:	http://festvox.org/packed/festival/%{version}/voices/festvox_cmu_us_slt_cg.tar.gz
+# Source12-md5:	9a25ede63962c27a87901ea18185e922
+Source13:	http://festvox.org/packed/festival/%{version}/voices/festvox_kallpc16k.tar.gz
+# Source13-md5:	4941a5e2e7ba37458aea500fb83f7466
+Source14:	http://festvox.org/packed/festival/%{version}/voices/festvox_rablpc16k.tar.gz
+# Source14-md5:	7b4def174509a08ed42730e0e015a308
 URL:		http://www.cstr.ed.ac.uk/projects/festival/
 Conflicts:	festival < 2.4-2
 BuildArch:	noarch
